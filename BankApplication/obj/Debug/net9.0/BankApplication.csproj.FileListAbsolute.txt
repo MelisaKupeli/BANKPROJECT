@@ -1,0 +1,16 @@
+D:\BankProject\BankApplication\bin\Debug\net9.0\BankApplication.deps.json
+D:\BankProject\BankApplication\bin\Debug\net9.0\BankApplication.dll
+D:\BankProject\BankApplication\bin\Debug\net9.0\BankApplication.pdb
+D:\BankProject\BankApplication\bin\Debug\net9.0\BankDAL.dll
+D:\BankProject\BankApplication\bin\Debug\net9.0\BankDAL.pdb
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.csproj.AssemblyReference.cache
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.AssemblyInfoInputs.cache
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.AssemblyInfo.cs
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.csproj.CoreCompileInputs.cache
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.sourcelink.json
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankAppl.95B82FE1.Up2Date
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.dll
+D:\BankProject\BankApplication\obj\Debug\net9.0\refint\BankApplication.dll
+D:\BankProject\BankApplication\obj\Debug\net9.0\BankApplication.pdb
+D:\BankProject\BankApplication\obj\Debug\net9.0\ref\BankApplication.dll

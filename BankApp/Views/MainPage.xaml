@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BankApp.MainPage">
+    <VerticalStackLayout Padding="20">
+        <Label x:Name="lblNoRecords" Text="No Customer Records" 
+               FontSize="20" 
+               HorizontalOptions="Center"
+               IsVisible="False"/>
+
+        <CollectionView x:Name="customerList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="5" BorderColor="Gray">
+                        <StackLayout>
+                            <Label Text="{Binding Name}" FontSize="18" FontAttributes="Bold"/>
+                            <Label Text="{Binding DateOfBirth, StringFormat='DOB: {0:yyyy-MM-dd}'}"/>
+                            <Label Text="{Binding Balance, StringFormat='Balance: {0:C}'}"/>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button Text="Add Customer" Clicked="GoToAddCustomerPage"/>
+    </VerticalStackLayout>
+</ContentPage>

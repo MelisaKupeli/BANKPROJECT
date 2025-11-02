@@ -1,0 +1,7 @@
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.csproj.AssemblyReference.cache
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.AssemblyInfoInputs.cache
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.AssemblyInfo.cs
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.csproj.CoreCompileInputs.cache
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\BankAPI\BankAPI\obj\Debug\net8.0\BankAPI.MvcApplicationPartsAssemblyInfo.cache
